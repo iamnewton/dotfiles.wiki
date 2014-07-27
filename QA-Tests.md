@@ -4,7 +4,7 @@ Here's a list of things to test in order to ensure the installation was successf
     1. `stdout` verification should be straightforward as you're just looking at the output printed to the Terminal window.
     2. To verify there are no errors in the log
         1. Open up the Console.app (`open /Applications/Utilities/Console.app`) and look under Files > ~/Library/Logs > dotfiles.log and look for anything that printed out `ERROR:` after the timestamp
-        2. Run `cat ~/Library/Logs/dotfiles.log | grep "ERROR" and check in `stdout`.
+        2. Run `cat ~/Library/Logs/dotfiles.log | grep "ERROR"` and check in `stdout`.
     3. **N.B.** - any warnings are okay, but you should still read them to ensure it doesn't conflict with your setup.
 2. Open a new tab in Terminal to ensure there are no errors printing out in the `$PS1` or command prompt.
     1. While you're there be sure to verify that the colors are correct in any directory as well as the syntax and symbols.  Check the [README](https://github.com/chrisopedia/dotfiles/blob/master/README.md#custom-bash-prompt) to ensure the symbols match.

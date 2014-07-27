@@ -23,7 +23,7 @@ Here's a list of things to test in order to ensure the installation was successf
     1. Change to your home directory.
     2. Ensure that all symlinks are pointing to the `/usr/local/opt/dotfiles/` directory.
     3. Easiest way to verify is to check against [/usr/local/opt/dotfiles/opt/symlinks](https://github.com/chrisopedia/dotfiles/blob/master/opt/symlinks) file 
-    4. One exception is the `.gitignore`, which should just be in your `$HOME` directory as it gets copied over.
+    4. One exception is the `.gitconfig`, which should just be in your `$HOME` directory as it gets copied over.
 Ensure the correct `$SHELL` is set to Homebrew version (`/usr/local/bin/bash`)
 9. Verify Git user and email are set up in the configuration
     1. Run `git config --global --get user.name`

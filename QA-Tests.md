@@ -28,3 +28,6 @@ Ensure the correct `$SHELL` is set to Homebrew version (`/usr/local/bin/bash`)
     1. Run `git config --global --get user.name`
     2. Run `git config --global --get user.email`
 10. Verify `.inputrc` works by typing in a really long command and then pressing `esc` and moving around the commands like you would in ViM.
+11. Run commands:
+    1. `echo $SHELL` to ensure bash is pointed to the correct shell; should expect `/usr/local/bin/bash`
+    2. `echo $BASH_VERSION` to ensure bash has been upgraded; should expect **~4.3.18** or greater

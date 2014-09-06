@@ -24,13 +24,13 @@ Here's a list of things to test in order to ensure the installation was successf
     2. Ensure that all symlinks are pointing to the `/usr/local/opt/dotfiles/` directory.
     3. Easiest way to verify is to check against [/usr/local/opt/dotfiles/opt/symlinks](https://github.com/chrisopedia/dotfiles/blob/master/opt/symlinks) file 
     4. One exception is the `.gitconfig`, which should just be in your `$HOME` directory as it gets copied over.
-Ensure the correct `$SHELL` is set to Homebrew version (`/usr/local/bin/bash`)
-9. Verify Git user and email are set up in the configuration
+10. Ensure the correct `$SHELL` is set to Homebrew version (`/usr/local/bin/bash`)
+11. Verify Git user and email are set up in the configuration
     1. Run `git config --global --get user.name`
     2. Run `git config --global --get user.email`
     3. Run `which git` to verify its pointing at `/usr/local/bin/git`
-10. Verify `.inputrc` works by typing in a really long command and then pressing `esc` and moving around the commands like you would in ViM.
-11. Run commands:
+12. Verify `.inputrc` works by typing in a really long command and then pressing `esc` and moving around the commands like you would in ViM.
+13. Run commands:
     1. `echo $SHELL` to ensure bash is pointed to the correct shell; should expect `/usr/local/bin/bash`
     2. `echo $BASH_VERSION` to ensure bash has been upgraded; should expect **~4.3.18** or greater
-12. `which php` to ensure `/usr/local/bin/php`
+14. `which php` to ensure `/usr/local/bin/php`

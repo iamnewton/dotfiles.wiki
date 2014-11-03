@@ -49,3 +49,5 @@
 * [wget](http://www.gnu.org/software/wget/) - a free software package for retrieving files using HTTP, HTTPS and FTP, the most widely-used Internet protocols
 * [wp-cli](http://wp-cli.org/) - set of command-line tools for managing WordPress installations
 * [vim](http://www.vim.org) - the editor; latest version with python3 support
+
+[vim-ctags]: http://andrew.stwrt.ca/posts/vim-ctags "Vim and Ctags"

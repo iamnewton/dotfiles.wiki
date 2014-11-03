@@ -19,6 +19,8 @@
 * https://www.google.com/search?q=defaults+write+%2FLibrary%2FPreferences%2Fcom.apple.loginwindow&oq=defaults+write+%2FLibrary%2FPreferences%2Fcom.apple.loginwindow&aqs=chrome..69i57j0l5.278j0j7&sourceid=chrome&espv=210&es_sm=91&ie=UTF-8
 * https://github.com/godlygeek/csapprox
 * http://framerjs.com/
+* http://www.linux.com/learn/tutorials/442419-vim-tips-working-with-external-commands
+* http://andrew.stwrt.ca/posts/vim-ctags
 
 Repos to Download and Check Against
 * https://github.com/mathiasbynens/dotfiles

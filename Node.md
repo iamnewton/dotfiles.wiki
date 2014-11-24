@@ -15,7 +15,9 @@
 * [is-up](https://github.com/sindresorhus/is-up) - Check whether a website is up or down
 * [imageoptim-cli](http://jamiemason.github.io/ImageOptim-CLI/) - automates batch optimisation of images
 * [jscs](https://github.com/jscs-dev/node-jscs) - JavaScript Code Style checker
+* [jsfmt](http://rdio.github.io/jsfmt/) - formatting, searching, and rewriting JavaScript
 * [jshint](http://www.jshint.com/) - community-driven tool to detect errors and potential problems in JavaScript code and to enforce your team's coding conventions
+* [jsinspect](https://github.com/danielstjules/jsinspect) - Detect copy-pasted and structurally similar code
 * [jsonlint](http://zaach.github.io/jsonlint/) - a JSON parser and validator with a CLI
 * [karma-cli](http://karma-runner.github.io/0.12/intro/installation.html) - Spectacular Test Runner for JavaScript
 * [myth](http://myth.io/) - CSS preprocessor that acts like a polyfill for future versions of the spec
@@ -26,6 +28,8 @@
 * [svgo](https://github.com/svg/svgo) - SVGO is a Nodejs-based tool for optimizing SVG vector graphics files
 * [takana](http://usetakana.com/) - See your SCSS and CSS style changes live, in the browser, as you type them
 * [tldr](https://github.com/rprieto/tldr) - Simplified and community-driven man pages
-* [uncss](https://github.com/giakki/uncss) - remove unused styles from CSS
-* [vtop](https://github.com/MrRio/vtop) - graphical activity monitor for the command line
+* [tmi](https://github.com/addyosmani/tmi) - Discover your image weight on the web
+* [uncss](https://github.com/giakki/uncss) - Remove unused styles from CSS
+* [vtop](https://github.com/MrRio/vtop) - Graphical activity monitor for the command line
+* [webpagetest-api](https://github.com/marcelduran/webpagetest-api) - WebPageTest API wrapper for NodeJS
 * [yo](http://yeoman.io/) - Yeoman is a robust and opinionated client-side stack, comprising tools and frameworks that can help developers quickly build beautiful web applications

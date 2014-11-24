@@ -32,6 +32,7 @@
 * [peco](https://github.com/peco/peco) - Simplistic interactive filtering tool
 * [phantomjs](http://phantomjs.org/) - headless WebKit scriptable with a JavaScript API
 * [php55 (via homebrew-php)](https://github.com/homebrew/homebrew-php) - centralized repository for PHP-related brews
+* [pup](https://github.com/EricChiang/pup) - parsing HTML at the command line
 * [rename](http://plasmasturm.org/code/rename/) - renames files according to modification rules specified on the command line
 * [rsync](https://rsync.samba.org/) - an open source utility that provides fast incremental file transfer; latest version
 * [shellcheck](http://www.shellcheck.net/) - static analysis tool for shell scripts

@@ -27,6 +27,7 @@
 	* [svgo (via npm)](https://github.com/svg/svgo)
 * [jpeg](https://en.wikipedia.org/wiki/Libjpeg) - implements JPEG decoding and encoding functions alongside various utilities for handling JPEG images
 * [jq](http://stedolan.github.io/jq/) - a lightweight and flexible command-line JSON processor
+* [less](www.greenwoodsoftware.com/less/index.html) - a free, open-source file page; latest version
 * [mysql](http://www.mysql.com) - open source database
 * [node](http://nodejs.org/) - platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications
 * [peco](https://github.com/peco/peco) - Simplistic interactive filtering tool

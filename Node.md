@@ -7,6 +7,7 @@
 * [csscomb](http://csscomb.com/) - CSS coding style formatter
 * [csslint](http://csslint.net/) - lint for CSS
 * [david](https://david-dm.org/) - keep your Nodejs project dependencies up to date
+* [devtool](https://mattdesl.svbtle.com/debugging-nodejs-in-chrome-devtools) - general purpose module and application development, instead of existing tools like nodemon
 * [gify](https://github.com/visionmedia/node-gify) - convert videos to gifs using ffmpeg and gifsicle
 * [grunt-cli](http://gruntjs.com/) - JavaScript task runner
 * [grunt-devtools](https://github.com/vladikoff/grunt-devtools) - Grunt task runner extension for Chrome Developer Tools

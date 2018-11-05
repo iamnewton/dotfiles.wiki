@@ -3,8 +3,8 @@
 * [GNU core utilities](http://www.gnu.org/software/coreutils/) - basic file, shell and text manipulation utilities of the GNU operating system; latest version
 * [ack](http://betterthangrep.com/) - file search
 * [atdtool](http://www.afterthedeadline.com/) - artificial intelligence and natural language processing technology to find your writing errors and offer smart suggestions
+* [archey](https://github.com/obihann/archey-osx) - an OSX script to print out system information on the command line.
 * [bash](http://en.wikipedia.org/wiki/Bash_(Unix_shell)) - shell language; latest version
-* [composer](https://getcomposer.org/) - dependency manager for PHP
 * [ctags](http://ctags.sourceforge.net/) - tag generator; used for moving around function definitions <sup>[1][vim-ctags]</sup>
 * [ffmpeg](http://ffmpeg.org/) - cross-platform solution to record, convert and stream audio and video
 * [ghi](https://github.com/stephencelis/ghi) - GitHub Issues on the command line. Use your `$EDITOR`, not your browser.
